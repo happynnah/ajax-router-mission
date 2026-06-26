@@ -1,12 +1,12 @@
 import { Routes, Route } from "react-router-dom";
 import { useState, useEffect } from "react";
 import Layout from "./components/Layout";
-import Home from "./pages/Home";
-import Posts from "./pages/Posts";
-import PostDetail from "./pages/PostDetail";
-import PostNew from "./pages/PostNew";
-import PostEdit from "./pages/PostEdit";
-import NotFound from "./pages/NotFound";
+import Home from "./Pages/Home";
+import Posts from "./Pages/Posts";
+import PostDetail from "./Pages/PostDetail";
+import PostNew from "./Pages/PostNew";
+import PostEdit from "./Pages/PostEdit";
+import NotFound from "./Pages/NotFound";
 import "./App.css";
 
 function App() {
